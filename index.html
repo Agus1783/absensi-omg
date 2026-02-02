@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Absensi OMG</title>
+
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <div class="container">
+    <h1>ABSENSI OMG</h1>
+    <p class="subtitle">Silakan lakukan absensi</p>
+
+    <form id="absenForm">
+      <label for="nama">Nama</label>
+      <input type="text" id="nama" placeholder="Masukkan nama" required />
+
+      <label for="tipeAbsen">Tipe Absen</label>
+      <select id="tipeAbsen" required>
+        <option value="">-- Pilih --</option>
+        <option value="datang">Datang</option>
+        <option value="pulang">Pulang</option>
+      </select>
+
+      <div class="camera-box">
+        <video id="video" autoplay playsinline></video>
+        <canvas id="canvas" hidden></canvas>
+      </div>
+
+      <button type="button" id="captureBtn">Ambil Foto</button>
+
+      <img id="preview" alt="Preview Foto" />
+
+      <button type="submit" class="submit-btn" disabled>
+        Submit Absensi
+      </button>
+    </form>
+
+    <p id="status"></p>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
